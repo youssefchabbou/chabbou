@@ -1,0 +1,21 @@
+@font-face{font-family:'Fraunces';font-style:italic;font-weight:100 900;font-display:swap;src:url('../assets/fonts/fraunces-latin-opsz-italic.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:'Fraunces';font-style:italic;font-weight:100 900;font-display:swap;src:url('../assets/fonts/fraunces-latin-ext-opsz-italic.woff2') format('woff2');unicode-range:U+0100-02BA,U+1E00-1EFF}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{min-height:100vh;min-height:100dvh;background:#060d22;color:#e8eaf0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;display:flex;justify-content:center;padding:max(40px,env(safe-area-inset-top)) 20px max(32px,env(safe-area-inset-bottom))}
+main{width:100%;max-width:440px;display:flex;flex-direction:column}
+h1{font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:500;font-size:2.1rem;text-align:center;letter-spacing:.2px;margin-top:8px}
+.role{text-align:center;color:#9aa6c4;margin:14px 0 34px;font-size:1rem}
+.links{display:flex;flex-direction:column;gap:14px;list-style:none;padding:0}
+.links a{display:flex;align-items:center;gap:14px;min-height:60px;padding:0 18px;border:1px solid #3a4666;border-radius:14px;color:#e8eaf0;text-decoration:none;font-size:1.1rem;transition:background .15s,border-color .15s}
+.links a:active,.links a:hover{background:#0f1a3a;border-color:#6b7aa6}
+.links a:focus-visible{outline:2px solid #58a6ff;outline-offset:2px}
+.links svg{flex:none;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.links .label{flex:1}
+.links .end{width:16px;height:16px;color:#9aa6c4}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:40px;font-size:.8rem}
+.foot a{color:#7a86a6;text-decoration:none}
+.foot a:hover{color:#b6c0dc;text-decoration:underline}
+.lang select{background:transparent;color:#7a86a6;border:1px solid #2a3556;border-radius:8px;padding:5px 8px;font:inherit;font-size:.8rem}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+[dir=rtl] .links .end{transform:scaleX(-1)}
