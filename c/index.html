@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Youssef Chabbou</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Youssef Chabbou: engineering, aerospace, systems.">
+<meta name="theme-color" content="#060d22">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon-dark.png">
+<link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
+<link rel="stylesheet" href="../css/card.css">
+</head>
+<body>
+<main>
+  <h1>Youssef Chabbou</h1>
+  <p class="role">Engineering · Aerospace · Systems</p>
+  <ul class="links">
+    <li><a href="../assets/contact/youssef-chabbou.vcf" download><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="10" r="2.5"/><path d="M7.5 17c.8-2 2.4-3 4.5-3s3.7 1 4.5 3"/></svg><span class="label" data-k="save"></span><svg class="end" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></a></li>
+    <li><a href="https://www.linkedin.com/in/youssefchabbou/" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5M12 13c0-1.5 1-2 2-2s2 .6 2 2v3"/></svg><span class="label" data-k="linkedin"></span><svg class="end" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+    <li><a href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span class="label" data-k="portfolio"></span><svg class="end" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+    <li><a href="../assets/docs/chabbou_youssef_cv_en.pdf" id="cv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg><span class="label" data-k="cv"></span><svg class="end" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+    <li><a href="https://github.com/youssefchabbou" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.3-4-2-6-2.5m12 4.5v-3a2.6 2.6 0 0 0-.7-2c2.800-.3 5.700-1.400 5.700-6.200A4.800 4.800 0 0 0 18.700 4.800 4.500 4.500 0 0 0 18.600 1.500S17.500 1.200 15 3a11.800 11.800 0 0 0-6 0C6.500 1.200 5.400 1.500 5.400 1.500a4.500 4.500 0 0 0-.1 3.300A4.800 4.800 0 0 0 4 8.100c0 4.800 2.900 5.900 5.700 6.200a2.600 2.600 0 0 0-.7 2V21"/></svg><span class="label" data-k="github"></span><svg class="end" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+    <li><a href="../contact/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span class="label" data-k="touch"></span><svg class="end" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li>
+  </ul>
+  <p class="tag" data-k="tag"></p>
+</main>
+<script>
+(function(){
+  var T={
+    en:{save:"Save my contact",linkedin:"LinkedIn",portfolio:"Portfolio",cv:"Curriculum Vitae",github:"GitHub",touch:"Get in touch",tag:"Engineering. Curiosity. Innovation."},
+    fr:{save:"Enregistrer mon contact",linkedin:"LinkedIn",portfolio:"Portfolio",cv:"Curriculum Vitae",github:"GitHub",touch:"Me contacter",tag:"Ingénierie. Curiosité. Innovation."},
+    de:{save:"Kontakt speichern",linkedin:"LinkedIn",portfolio:"Portfolio",cv:"Lebenslauf",github:"GitHub",touch:"Kontakt aufnehmen",tag:"Ingenieurwesen. Neugier. Innovation."},
+    ar:{save:"حفظ جهة الاتصال",linkedin:"LinkedIn",portfolio:"الموقع الشخصي",cv:"السيرة الذاتية",github:"GitHub",touch:"تواصل معي",tag:"هندسة. فضول. ابتكار."}
+  };
+  var l=((navigator.language||"en").slice(0,2)).toLowerCase();
+  if(!T[l])l="en";
+  var q=new URLSearchParams(location.search).get("lang");
+  if(q&&T[q])l=q;
+  document.documentElement.lang=l;
+  if(l==="ar")document.documentElement.dir="rtl";
+  document.querySelectorAll("[data-k]").forEach(function(e){e.textContent=T[l][e.dataset.k]});
+  var cv=document.getElementById("cv");
+  cv.href="../assets/docs/chabbou_youssef_cv_"+l+".pdf";
+})();
+</script>
+</body>
+</html>
